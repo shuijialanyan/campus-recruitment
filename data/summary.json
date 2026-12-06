@@ -1,13 +1,13 @@
 {
-  "jobs_count": 11313,
+  "jobs_count": 11431,
   "majors_count": 93,
   "platforms_count": 49,
   "resources_count": 8,
   "public_source": {
     "repository": "HU-eun/campus-recruitment",
-    "commit": "ab91dc13619c79635e1f8f9f643159e672750cce",
-    "update_time": "2026-12-01 18:48:46",
-    "raw_count": 11511
+    "commit": "cf6bd759b3527bcd3ae59cad38e47c8214a714e5",
+    "update_time": "2026-12-05 10:21:03",
+    "raw_count": 11629
   },
-  "update_time": "2026-12-04 10:50:24"
+  "update_time": "2026-12-06 17:50:48"
 }
